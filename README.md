@@ -1,0 +1,48 @@
+<h1 align="center">Tucari — Linux Brasileiro</h1>
+
+<p align="center">
+  <em>Um Linux brasileiro para explorar um mundo melhor.</em><br>
+  <sub>A Brazilian Linux ecosystem · Un Linux brasileño</sub>
+</p>
+
+<p align="center">
+  <a href="https://tucari.com.br/">🌐 tucari.com.br</a> ·
+  <a href="https://tucari.com.br/baixar/">⬇️ Baixar</a> ·
+  <a href="https://distrowatch.com/">DistroWatch</a>
+</p>
+
+---
+
+## O que é o Tucari
+
+O **Tucari** é um ecossistema de software brasileiro, de código aberto, pensado
+para tornar a experiência Linux mais simples, humana e confiável — sem esconder
+os detalhes técnicos de quem quer ir além. É a evolução do antigo **Guatá OS**.
+
+Uma marca, três caminhos:
+
+| Produto | O que é | Estado | Saiba mais |
+|---|---|---|---|
+| 🖥️ **Tucari OS** | Distribuição desktop, leve e intuitiva, para o dia a dia | Beta público | [tucari.com.br/os](https://tucari.com.br/os/) |
+| 🖧 **Tucari Server** | Servidor brasileiro com instalação em 1 comando (Rocky/Oracle 9) | Em uso | [tucari.com.br/servidor](https://tucari.com.br/servidor/) |
+| 🎮 **Tucari Game** | Modo console: liga direto num videogame, no controle (Steam, Epic, emuladores) | Em construção | em breve |
+
+## Princípios
+
+- 🇧🇷 **Feito no Brasil**, em português — e disponível em 3 idiomas (pt / en / es).
+- 🔓 **Código aberto** e transparente.
+- 🛡️ **Segurança e privacidade por concepção** (LGPD desde o início).
+- 🧭 **Fácil para quem está começando**, poderoso para quem é técnico.
+
+## Baixar
+
+As imagens oficiais ficam em **[tucari.com.br/baixar](https://tucari.com.br/baixar/)**.
+
+## Comunidade e contato
+
+- Site: **[tucari.com.br](https://tucari.com.br/)**
+- Contato: **woliveira@tucari.com.br**
+
+---
+
+<p align="center"><sub>Tucari · Linux feito no Brasil 🦜</sub></p>
