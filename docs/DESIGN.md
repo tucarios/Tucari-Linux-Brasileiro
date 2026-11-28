@@ -88,3 +88,24 @@ Guatá (capivara) = marca anterior; aparece só na narrativa "passou o bastão".
 - Branco/cinza frio como fundo padrão → usar porcelana quente.
 - Roxo-gradiente, Space Grotesk/Inter como "fonte segura" genérica, tudo centralizado.
 - Emoji como ícone de UI → preferir **SVG** limpo (traço 1.9, cor laranja).
+
+## O sistema (plataformas) — uma marca, várias mãos
+
+A **marca e os princípios** (cores, fontes, Tuka, "jeito Tucari") são os mesmos em
+todo lugar. O que muda é **onde** cada token é aplicado:
+
+| Plataforma | Como aplica os tokens |
+|---|---|
+| **Site e apps web** | `tucari-tokens.css` direto (`var(--orange)` etc.). |
+| **Tucari Game (console)** | A UI é HTML/CSS — importa o `tucari-tokens.css`. O design system É a base dela. |
+| **Tucari OS Desktop** | Tema GTK/Qt, Plymouth (boot), greeter (login), ícones, wallpapers — **mesmas cores/fontes/Tuka**, traduzidas pro formato de cada tema. |
+| **Tucari Server** | Pacote `tucari-visual` (os-release, menu, logo) — alinhar aos mesmos tokens. |
+
+### Regras de ouro ao levar pro sistema
+- **Cor de marca** em botões/foco/seleção = `#F47A20`. Fundos escuros = `#0C1728`.
+- **Boot/login nunca improvisados**: Plymouth e greeter seguem a paleta; nada de
+  papel de parede de base de terceiros (ex.: trocar o padrão da Bazzite no Game).
+- **Tuka com função**, não enfeite: guia, boas-vindas, estados vazios.
+- **Acessível**: contraste legível, foco visível, funciona no controle (console).
+
+> Fonte única da verdade: este documento. Site, OS, Game e apps bebem daqui.
