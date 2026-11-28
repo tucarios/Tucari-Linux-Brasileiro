@@ -25,7 +25,7 @@
 | `--porcelain` | `#F5F3ED` | Fundo claro **quente** (preferir a branco frio) |
 | `--paper-2` | `#EEF2F7` | Fundo claro alternativo (seções) |
 | `--green` | `#22C55E` | Sucesso / "funciona" |
-| `--line` | `#E7E2D7` | Bordas sutis |
+| `--line` | `#E4E0D6` | Bordas sutis |
 | `--t-ink` | `#0C1728` | Texto primário |
 | `--t-muted` | `#56616F` | Texto secundário |
 
