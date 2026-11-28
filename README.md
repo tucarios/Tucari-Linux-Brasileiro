@@ -60,6 +60,12 @@ As imagens oficiais ficam em **[tucari.com.br/baixar](https://tucari.com.br/baix
 - Contato: **woliveira@tucari.com.br**
 - Como ajudar: **[docs/CONTRIBUINDO.md](docs/CONTRIBUINDO.md)**
 
+## Licença
+
+Código e documentação sob **[Apache License 2.0](LICENSE)**.
+A marca **"Tucari"** e o logotipo são de titularidade do projeto e **não** são
+cobertos pela licença — ver [NOTICE](NOTICE).
+
 ---
 
 <p align="center"><sub>Tucari · Linux feito no Brasil 🦜</sub></p>
